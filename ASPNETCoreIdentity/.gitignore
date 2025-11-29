@@ -1,0 +1,12 @@
+# Backend
+backend/Portal.Api/bin/
+backend/Portal.Api/obj/
+backend/**/app.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS/IDE
+.DS_Store
+.vscode/
